@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "name": "Laptop Pro X",
+    "price": 1450,
+    "image": "/images/laptop.jpg",
+    "description": "Una laptop potente para profesionales creativos y desarrolladores."
+  },
+  {
+    "id": 2,
+    "name": "Smartphone Galaxy Z",
+    "price": 980,
+    "image": "/images/zfold.jpg",
+    "description": "El último smartphone con cámara de alta resolución y pantalla OLED."
+  },
+  {
+    "id": 3,
+    "name": "Auriculares SoundWave",
+    "price": 199,
+    "image": "/images/auriculares.jpg",
+    "description": "Cancelación de ruido activa y 20 horas de batería."
+  },
+  {
+    "id": 4,
+    "name": "Smartwatch Fit Pro",
+    "price": 275,
+    "image": "/images/smartwatch.jpg",
+    "description": "Monitorea tu actividad física, ritmo cardíaco y sueño."
+  },
+  {
+    "id": 5,
+    "name": "Tablet Digitalis 11",
+    "price": 520,
+    "image": "/images/tablet.jpg",
+    "description": "Ideal para dibujar, leer y ver contenido multimedia en alta definición."
+  },
+  {
+    "id": 6,
+    "name": "Cámara Reflex EOS",
+    "price": 1100,
+    "image": "/images/camara.jpg",
+    "description": "Captura fotos y videos de calidad profesional con lentes intercambiables."
+  }
+]
